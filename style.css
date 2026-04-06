@@ -1,0 +1,108 @@
+/* definimos los colores y fondos */
+
+h1{
+    font-size: 20px;
+    font-family: sans-serif;
+    font-weight: bold;
+    border-style: solid;
+    /* border-color: red;
+    border-radius: 5px; */
+    align-content: center;
+    color: red;
+    text-align: center;
+}
+h2{
+    font-weight: bold;
+    font-size: 14px;
+    font-family: sans-serif;
+}
+
+/* si deseas estilizar varios elementos a la vez */
+header, section, footer, aside, nav, article, hgroup{
+    display: block; /* para colocar todos los elemetos en bloque */
+}
+
+/* Alinear los textos del cuerpo */
+body{
+
+    text-align: center;
+    background-color: gray; /*color del fondo*/
+    width: 940px;
+    border: 1px solid black;
+    margin: 15px auto;
+    /* Aplica 30 px arriba y autoajusta las margenes derecha e izquierda */
+    /* padding: 10px; */
+}
+/* Estilizamos el header */
+.header{
+    background: #fffbb9;
+    border: 1px solid #999999;
+    padding: 5px; /* Espacio hacia adentro */
+    vertical-align: auto;
+}
+
+.header h1{
+    text-align: center;
+}
+.menu{
+    background: #bdc3c7;
+    padding: 5px 15px; /* espacio arriba y abajo de 5, a los lados de 15px */
+    text-align: left; /*alinear a la izquierda las opciones */
+}
+
+.menu li{ /*estilizar todo elemento li que esté dentro de una clase menu*/
+    list-style: none; /*quitar los tres punticos del menu*/
+    padding: 5px; /*espacios de 5px entre cada opción*/
+    font: bold 12px verdana;
+    border: 1px solid black; /*bordes de las opciones*/
+    display: inline-block; /*ubicar en línea horizontal las opciones*/
+     
+
+}
+
+.seccion{
+    width: 600px; /*Ancho del area del html, dejar espacio para ASIDE*/
+    margin: 20px;
+    /* border:1px solid black; */
+    float: left; /*se incluye para que la sección flote y al flotar se salga del*/
+}
+
+article{
+    background: #fffbcc; /*darle fondo a los articulos*/
+    border: 1px solid #999;
+    margin-bottom: 15px; /*separar los artículos*/
+}
+time{
+    color: #999;
+}
+article footer{ /*estilizar todos los pies de página que estén dentro de un artículo*/
+    text-align: right; /*alinea los comentarios*/
+}
+.columna{
+    width: 300px; /*ancho del aside*/
+    /* border: 1px solid black */
+    float: left; /*se incluye para que el aside flote y al flotar se sale del ma*/
+    margin: 20px 0px; /*alinear el aside con el seccion por la parte superior*/
+}
+/* Estilizar los dos mensajes */
+.columna blockquote{
+
+    /* border: 1px solid black; */
+    /* border: 1px dashed black;  Bordes punteados*/
+    border: 0px solid black;
+    padding: 40px;
+    background: #fffbb9;
+}
+.pie{
+    clear: both; /*volver a la posición normal el ASIDE*/
+    padding: 20px;
+    background: #2d3436;
+    color: #ffffff;
+}
+/* Estilizar el logotipo */
+img{
+    width: 200px; /*estilizar el ancho de la imagen a 200px*/
+    display: block; /*al mover el logo, se coloca lineal al frente de publicación*/ 
+    margin: auto; /*ubica el logo en el centro.*/
+    height: 140px;
+}
